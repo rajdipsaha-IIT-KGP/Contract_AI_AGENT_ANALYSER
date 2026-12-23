@@ -1,0 +1,102 @@
+# RESIDENTIAL RENTAL AGREEMENT
+
+**Agreement Date:** 1 January 2027
+
+This Residential Rental Agreement is made between the following parties:
+
+**Landlord:** Mr. Amit Sharma  
+**Address:** 12 Park Street, Kolkata, West Bengal, India
+
+**Tenant:** Mr. Rahul Das  
+**Address:** 45 College Road, Kolkata, West Bengal, India
+
+The parties agree to the following terms and conditions:
+
+## 1. Property Details
+
+The Landlord agrees to rent a residential apartment located at Flat 302, Green Residency, Kolkata, West Bengal, India.
+
+The property consists of two bedrooms, one kitchen, one bathroom, and one living room.
+
+## 2. Rental Period
+
+The rental period shall begin on 1 January 2027 and end on 31 December 2027.
+
+Any extension of this agreement must be mutually agreed upon in writing.
+
+## 3. Monthly Rent
+
+The Tenant shall pay a monthly rent of INR 15,000.
+
+Rent must be paid on or before the 5th day of every month.
+
+A late payment penalty of INR 500 shall apply if rent is not paid within 10 days after the due date.
+
+## 4. Security Deposit
+
+The Tenant shall pay a refundable security deposit of INR 30,000 before occupying the property.
+
+The Landlord may deduct unpaid rent or documented costs for damage beyond normal wear and tear from the deposit.
+
+The remaining deposit shall be returned within 30 days after the Tenant vacates the property.
+
+## 5. Maintenance and Repairs
+
+The Tenant shall maintain the property in a clean and reasonable condition.
+
+The Landlord shall be responsible for major structural repairs.
+
+The Tenant shall be responsible for damage caused by negligence or misuse.
+
+## 6. Electricity and Water Charges
+
+The Tenant shall pay electricity, water, internet, and other utility charges based on actual consumption.
+
+## 7. Property Inspection
+
+The Landlord may inspect the property after providing at least 24 hours' prior notice to the Tenant, except in emergencies.
+
+## 8. Restrictions
+
+The Tenant shall not:
+
+- Sublet the property without written permission from the Landlord.
+- Use the property for illegal activities.
+- Make structural modifications without written consent.
+- Cause unreasonable disturbance to neighbouring residents.
+
+## 9. Termination
+
+Either party may terminate this agreement by providing 30 days' written notice.
+
+The Landlord may initiate termination if the Tenant repeatedly fails to pay rent or materially breaches the agreement.
+
+## 10. Dispute Resolution
+
+Any dispute arising from this agreement shall first be addressed through mutual discussion.
+
+If the dispute cannot be resolved, the parties may seek appropriate legal remedies under applicable Indian law.
+
+## 11. Special Condition
+
+The Landlord reserves the right to retain the entire security deposit if the Tenant vacates the property before the end of the rental period, regardless of the reason.
+
+## 12. Signatures
+
+By signing below, both parties acknowledge that they have read and agreed to the terms of this agreement.
+
+**Landlord Signature:** ______________________
+
+Name: Amit Sharma
+
+Date: ______________________
+
+**Tenant Signature:** ______________________
+
+Name: Rahul Das
+
+Date: ______________________
+
+---
+
+*Note: This is fictional sample data created for software testing, not a legally reviewed rental agreement.*

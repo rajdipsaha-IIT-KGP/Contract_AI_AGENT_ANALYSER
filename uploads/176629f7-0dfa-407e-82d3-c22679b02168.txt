@@ -1,0 +1,142 @@
+SERVICE AGREEMENT
+
+This Service Agreement ("Agreement") is made on 22 December 2026 ("Effective Date") by and between:
+
+PARTY A: ABC Technologies Private Limited, a fictional company having its principal office at 10 Park Street, Kolkata, West Bengal, India ("Client").
+
+PARTY B: Bright Solutions, a fictional service provider having its office at 25 College Road, Berhampore, West Bengal, India ("Service Provider").
+
+The Client and the Service Provider are individually referred to as a "Party" and collectively as the "Parties".
+
+1. PURPOSE AND SCOPE OF SERVICES
+
+The Client appoints the Service Provider to design, develop, test, and maintain a business website. The services include requirements gathering, user-interface design, backend development, database integration, testing, deployment assistance, and basic technical documentation.
+
+Any additional work outside this scope must be agreed upon in writing by both Parties before the work begins.
+
+2. TERM
+
+This Agreement begins on the Effective Date and continues for six months, unless terminated earlier in accordance with this Agreement. The Parties may extend the term through a written agreement.
+
+3. PAYMENT TERMS
+
+The total service fee is INR 1,20,000 (Rupees One Lakh Twenty Thousand only), excluding any applicable taxes.
+
+The Client shall pay the fee in the following instalments:
+
+(a) 30 percent upon signing this Agreement;
+(b) 40 percent upon completion of the first working version; and
+(c) 30 percent upon final delivery and acceptance.
+
+The Service Provider shall issue an invoice for each instalment. The Client shall pay each undisputed invoice within fifteen calendar days of receipt.
+
+If the Client disputes an invoice, the Client must notify the Service Provider in writing and explain the reason for the dispute. The Parties shall attempt to resolve the issue promptly.
+
+4. RESPONSIBILITIES OF THE SERVICE PROVIDER
+
+The Service Provider shall:
+
+(a) perform the services with reasonable care and professional skill;
+(b) provide progress updates at mutually agreed intervals;
+(c) protect confidential information received from the Client;
+(d) notify the Client of any material delay that may affect delivery; and
+(e) correct reproducible defects reported within thirty days after final delivery, provided the defects relate to the agreed scope.
+
+5. RESPONSIBILITIES OF THE CLIENT
+
+The Client shall:
+
+(a) provide accurate project requirements and necessary materials;
+(b) appoint a representative to provide approvals and feedback;
+(c) provide access to systems and accounts where reasonably necessary;
+(d) review submitted work within five business days; and
+(e) make payments in accordance with this Agreement.
+
+Delays caused by the Client's failure to provide required information or approvals may result in a reasonable adjustment to the delivery schedule.
+
+6. DELIVERY AND ACCEPTANCE
+
+The Service Provider shall submit the completed website to the Client for review. The Client shall either accept the deliverable or provide a written list of material issues within five business days.
+
+The Service Provider shall make reasonable corrections to issues that fall within the agreed scope. A deliverable shall not be considered rejected solely because the Client requests a new feature that was not included in the original scope.
+
+7. CONFIDENTIALITY
+
+Each Party shall keep confidential all non-public business, technical, financial, and operational information received from the other Party.
+
+Confidential information may be used only for performing or receiving the services under this Agreement. A Party may disclose such information if required by applicable law, provided that it gives prior notice where legally permitted.
+
+These confidentiality obligations shall continue for two years after termination of this Agreement.
+
+8. INTELLECTUAL PROPERTY
+
+Upon receipt of all payments due under this Agreement, the Client shall own the final project deliverables specifically created for the Client under this Agreement.
+
+The Service Provider retains ownership of its pre-existing tools, libraries, templates, methods, and general know-how. If any such material is incorporated into a deliverable, the Service Provider grants the Client a non-exclusive licence to use it as part of that deliverable.
+
+Third-party software and open-source components remain subject to their respective licence terms.
+
+9. WARRANTIES AND LIMITATION OF LIABILITY
+
+Each Party represents that it has authority to enter into this Agreement.
+
+The Service Provider shall make reasonable efforts to ensure that the delivered website conforms to the agreed requirements. However, the Service Provider does not guarantee uninterrupted operation of third-party hosting services, payment gateways, or external APIs.
+
+To the extent permitted by applicable law, neither Party shall be liable to the other for indirect or consequential losses arising from this Agreement.
+
+The total aggregate liability of either Party under this Agreement shall not exceed the total fees paid or payable under this Agreement, except where such limitation is prohibited by law or where liability arises from fraud or wilful misconduct.
+
+10. TERMINATION
+
+Either Party may terminate this Agreement by giving thirty days' written notice to the other Party.
+
+Either Party may terminate immediately if the other Party commits a material breach and fails to remedy that breach within fifteen days after receiving written notice.
+
+Upon termination, the Client shall pay for services properly performed and approved expenses incurred up to the effective termination date. The Service Provider shall hand over completed and paid-for deliverables.
+
+11. FORCE MAJEURE
+
+Neither Party shall be responsible for a delay caused by events beyond its reasonable control, including natural disasters, major network failures, government restrictions, or other events that could not reasonably have been prevented.
+
+The affected Party shall notify the other Party as soon as reasonably practicable and take reasonable steps to reduce the impact.
+
+12. DISPUTE RESOLUTION AND GOVERNING LAW
+
+The Parties shall first attempt to resolve disputes through good-faith discussions.
+
+If the dispute cannot be resolved within thirty days, either Party may pursue remedies available under applicable law.
+
+This Agreement shall be governed by the laws of India. Subject to applicable law, the courts having competent jurisdiction in Kolkata, West Bengal, shall have jurisdiction over disputes arising from this Agreement.
+
+13. NOTICES
+
+Any notice under this Agreement shall be sent in writing to the postal or email addresses designated by the Parties. A Party shall notify the other Party of any change in its contact details.
+
+14. ENTIRE AGREEMENT
+
+This Agreement represents the entire understanding between the Parties regarding its subject matter and replaces prior discussions or communications on that subject.
+
+Any amendment must be made in writing and signed or otherwise expressly accepted by both Parties.
+
+15. SIGNATURES
+
+The Parties indicate their acceptance of this Agreement by signing below.
+
+FOR THE CLIENT
+
+Name: ______________________________
+Title: _______________________________
+Signature: ___________________________
+Date: _______________________________
+
+FOR THE SERVICE PROVIDER
+
+Name: ______________________________
+Title: _______________________________
+Signature: ___________________________
+Date: _______________________________
+
+END OF SAMPLE AGREEMENT
+
+DISCLAIMER:
+This is a fictional sample document created solely for software testing and educational purposes. It is not legal advice and should not be used as an executed legal agreement without review by a qualified legal professional.
